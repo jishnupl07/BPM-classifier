@@ -1,6 +1,5 @@
 # BPM-classifier
 
-
 A simple Python script to scan a folder of audio files, estimate the BPM using `librosa`, and write the BPM into MP3 metadata using `mutagen`.
 
 ## Features
